@@ -1,0 +1,88 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0f2a;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav li {
+    cursor: pointer;
+    color: #9aa4ff;
+    font-weight: 500;
+}
+
+nav li.active {
+    color: white;
+    border-bottom: 3px solid #ffd600;
+    padding-bottom: 5px;
+}
+
+/* GRID DE PELÍCULAS */
+main {
+    padding: 20px 40px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+/* TARJETA */
+.movie-card h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.poster {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.poster img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.poster:hover img {
+    transform: scale(1.05);
+}
+
+/* Año */
+.year {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #2d6bff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
